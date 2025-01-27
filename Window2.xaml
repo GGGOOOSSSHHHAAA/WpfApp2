@@ -1,0 +1,23 @@
+﻿<Window x:Class="WpfApp1.Window2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="Window2" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="13*"/>
+            <RowDefinition Height="421*"/>
+        </Grid.RowDefinitions>
+        <Image HorizontalAlignment="Left" Height="64" Margin="2,0,0,0" VerticalAlignment="Top" Width="76" Source="/photo_2025-01-27_09-53-59.jpg" Grid.RowSpan="2"/>
+        <ComboBox Margin="-133,-3,803,318" Grid.RowSpan="2"/>
+        <Label Content="Выход" HorizontalAlignment="Left" Margin="-122,7,0,0" VerticalAlignment="Top" Height="28" Width="89" Grid.RowSpan="2"/>
+        <Label Content="Изменить фото&#xD;&#xA; профиля" HorizontalAlignment="Left" Margin="-122,36,0,0" VerticalAlignment="Top" Height="48" Width="106" Grid.Row="1"/>
+        <Label Content="Добро пожаловать!" HorizontalAlignment="Left" Margin="212,42,0,0" Grid.Row="1" VerticalAlignment="Top" Height="42" Width="230" FontSize="24"/>
+        <Label Content="Создайте свою первую&#xD;&#xA; задачу! " HorizontalAlignment="Left" Margin="212,104,0,0" Grid.Row="1" VerticalAlignment="Top" Height="74" Width="267" FontSize="24"/>
+        <Button Content="Создать первую задачу" HorizontalAlignment="Left" Margin="212,204,0,0" Grid.Row="1" VerticalAlignment="Top" Height="31" Width="165" Background="#FFFD7C7C" Foreground="White"/>
+
+    </Grid>
+</Window>
